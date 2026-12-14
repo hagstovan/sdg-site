@@ -212,9 +212,6 @@ _tabs:
   - scope: global
     title: indicator.global_metadata
     description: indicator.global_metadata_blurb
-  - scope: sources
-    title: indicator.sources
-    description: ''
 news:
   category_links: false
 non_global_metadata: ''
